@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         GeoFS ATC – Dual Airport Route · Global Random Runways
 // @namespace    https://github.com/zssszscnplane/geofs-atc
-// @version      1.3
+// @version      1.0
 // @description  Enter departure, arrival, and callsign. Randomly assigns runways. Features auto bilingual (EN/ZH) switching for mainland China airports, and JSON flight log export.
 // @author       zssszscnplane
 // @match        https://www.geo-fs.com/*
@@ -18,7 +18,7 @@
   // Configuration
   // ============================================================
   const CONFIG = {
-    DATA_URL: 'https://gh-proxy.org/https://raw.githubusercontent.com/zssszscnplane/GeoFS-MCDU-Addon/refs/heads/main/All%20Airports%20and%20Runway%20in%20the%20world%20.json',
+    DATA_URL: 'https://gh-proxy.org/https://raw.githubusercontent.com/zssszscnplane/GeoFS-ATC-Addon/refs/heads/main/All%20Airports%20and%20Runway%20in%20the%20world%20.json',
     
     // Typewriter effect speed (ms/char). 40 = normal, 0 = instant, 100 = slow.
     typeSpeed: 40,
